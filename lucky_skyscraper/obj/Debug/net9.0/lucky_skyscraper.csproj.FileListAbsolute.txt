@@ -1,0 +1,14 @@
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.AssemblyInfoInputs.cache
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.AssemblyInfo.cs
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.csproj.CoreCompileInputs.cache
+C:\Users\chris\nbi\lucky_skyscraper\bin\Debug\net9.0\lucky_skyscraper.exe
+C:\Users\chris\nbi\lucky_skyscraper\bin\Debug\net9.0\lucky_skyscraper.deps.json
+C:\Users\chris\nbi\lucky_skyscraper\bin\Debug\net9.0\lucky_skyscraper.runtimeconfig.json
+C:\Users\chris\nbi\lucky_skyscraper\bin\Debug\net9.0\lucky_skyscraper.dll
+C:\Users\chris\nbi\lucky_skyscraper\bin\Debug\net9.0\lucky_skyscraper.pdb
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.dll
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\refint\lucky_skyscraper.dll
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.pdb
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\lucky_skyscraper.genruntimeconfig.cache
+C:\Users\chris\nbi\lucky_skyscraper\obj\Debug\net9.0\ref\lucky_skyscraper.dll

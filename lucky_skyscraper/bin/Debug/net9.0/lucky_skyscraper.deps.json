@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "lucky_skyscraper/1.0.0": {
+        "runtime": {
+          "lucky_skyscraper.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "lucky_skyscraper/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

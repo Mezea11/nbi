@@ -1,0 +1,14 @@
+C:\Users\chris\nbi\Riskorn\bin\Debug\net9.0\Riskorn.exe
+C:\Users\chris\nbi\Riskorn\bin\Debug\net9.0\Riskorn.deps.json
+C:\Users\chris\nbi\Riskorn\bin\Debug\net9.0\Riskorn.runtimeconfig.json
+C:\Users\chris\nbi\Riskorn\bin\Debug\net9.0\Riskorn.dll
+C:\Users\chris\nbi\Riskorn\bin\Debug\net9.0\Riskorn.pdb
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.AssemblyInfoInputs.cache
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.AssemblyInfo.cs
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.csproj.CoreCompileInputs.cache
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.dll
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\refint\Riskorn.dll
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.pdb
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\Riskorn.genruntimeconfig.cache
+C:\Users\chris\nbi\Riskorn\obj\Debug\net9.0\ref\Riskorn.dll

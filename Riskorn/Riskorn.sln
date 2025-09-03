@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Riskorn", "Riskorn.csproj", "{6F8DBFBF-ED6B-9DDB-74A0-F179B6C22833}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6F8DBFBF-ED6B-9DDB-74A0-F179B6C22833}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6F8DBFBF-ED6B-9DDB-74A0-F179B6C22833}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6F8DBFBF-ED6B-9DDB-74A0-F179B6C22833}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6F8DBFBF-ED6B-9DDB-74A0-F179B6C22833}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C03AB926-2E9A-4CBE-8BB0-7D0FF314799F}
+	EndGlobalSection
+EndGlobal
