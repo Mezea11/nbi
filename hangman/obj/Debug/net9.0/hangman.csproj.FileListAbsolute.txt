@@ -12,3 +12,4 @@ C:\Users\chris\nbi\hangman\obj\Debug\net9.0\refint\hangman.dll
 C:\Users\chris\nbi\hangman\obj\Debug\net9.0\hangman.pdb
 C:\Users\chris\nbi\hangman\obj\Debug\net9.0\hangman.genruntimeconfig.cache
 C:\Users\chris\nbi\hangman\obj\Debug\net9.0\ref\hangman.dll
+C:\Users\chris\nbi\hangman\obj\Debug\net9.0\hangman.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Riskorn")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+235791d20b1382ba87c5ab95c53d76f2818af626")]
 [assembly: System.Reflection.AssemblyProductAttribute("Riskorn")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Riskorn")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

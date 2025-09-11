@@ -1,0 +1,15 @@
+C:\Users\chris\nbi\wardrobe\bin\Debug\net9.0\wardrobe.exe
+C:\Users\chris\nbi\wardrobe\bin\Debug\net9.0\wardrobe.deps.json
+C:\Users\chris\nbi\wardrobe\bin\Debug\net9.0\wardrobe.runtimeconfig.json
+C:\Users\chris\nbi\wardrobe\bin\Debug\net9.0\wardrobe.dll
+C:\Users\chris\nbi\wardrobe\bin\Debug\net9.0\wardrobe.pdb
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.AssemblyInfoInputs.cache
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.AssemblyInfo.cs
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.csproj.CoreCompileInputs.cache
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.sourcelink.json
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.dll
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\refint\wardrobe.dll
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.pdb
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\wardrobe.genruntimeconfig.cache
+C:\Users\chris\nbi\wardrobe\obj\Debug\net9.0\ref\wardrobe.dll
